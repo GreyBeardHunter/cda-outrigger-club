@@ -7,7 +7,7 @@ const navLinks = [
   { label: "Schedule", href: "#schedule" },
   { label: "Calendar", href: "/calendar" },
   { label: "Events", href: "#events" },
-  { label: "Sponsorship", href: "/sponsorship" },
+  { label: "Sponsorship", href: "https://www.zeffy.com/en-US/donation-form/sponsorship-for-cda-outrigger-canoe-club" },
   { label: "Contact", href: "#contact" },
 ];
 
