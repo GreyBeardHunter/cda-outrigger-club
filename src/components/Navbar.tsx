@@ -7,7 +7,7 @@ const navLinks = [
   { label: "Schedule", href: "#schedule" },
   { label: "Calendar", href: "/calendar" },
   { label: "Events", href: "#events" },
-  { label: "Sponsorship", href: "https://www.zeffy.com/en-US/donation-form/sponsorship-for-cda-outrigger-canoe-club" },
+  { label: "Sponsorship", href: "/sponsorship" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -41,14 +41,18 @@ const Navbar = () => {
         <div className="hidden md:flex items-center gap-6 lg:gap-8">
           {navLinks.map((link) => (
             <a
-              href="https://www.zeffy.com/en-US/donation-form/sponsorship-for-cda-outrigger-canoe-club"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-body text-sm text-primary-foreground/60 hover:text-accent transition-colors"
+              key={link.href}
+              href={link.href}
+              target={link.href.startsWith("http") ? "_blank" : undefined}
+              rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+              className={`font-body font-medium text-sm tracking-wide transition-colors duration-300 hover:text-accent ${
+                scrolled ? "text-foreground" : "text-primary-foreground/90"
+              }`}
             >
-              Sponsorship
+              {link.label}
             </a>
           ))}
+
           <Button variant="accent" size="sm" asChild>
             <a href="#schedule">Paddle With Us</a>
           </Button>
