@@ -138,7 +138,6 @@ const Sponsorship = () => {
                 3–5 Founding Sponsors maximum — ensuring meaningful recognition for those who help launch the club.
               </p>
             </div>
-
             {/* Aloha Sponsor */}
             <div className="bg-card rounded-2xl border border-border shadow-md p-8 md:p-10">
               <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-6">
@@ -165,7 +164,6 @@ const Sponsorship = () => {
                 ))}
               </ul>
             </div>
-
             {/* ʻOhana Partner */}
             <div className="bg-card rounded-2xl border border-border shadow-md p-8 md:p-10">
               <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-6">
@@ -188,7 +186,6 @@ const Sponsorship = () => {
                 )}
               </ul>
             </div>
-
             {/* Community Partner & Individual Supporter side by side */}
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-card rounded-2xl border border-border shadow-md p-8">
@@ -223,6 +220,34 @@ const Sponsorship = () => {
                     </li>
                   ))}
                 </ul>
+              </div>
+            </div>{" "}
+            {/* Direct Donation Banner */}
+            <div className="mt-12 bg-card rounded-2xl border border-accent/30 shadow-lg p-8 md:p-10 text-center relative overflow-hidden">
+              <div className="max-w-2xl mx-auto space-y-4">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-accent/15 text-accent mb-2">
+                  <Heart className="w-6 h-6" />
+                </div>
+                <h3 className="font-heading font-bold text-2xl md:text-3xl text-foreground">
+                  Ready to Support the Waʻa?
+                </h3>
+                <p className="font-body text-muted-foreground text-base md:text-lg">
+                  Every contribution helps acquire equipment, build youth and community programs, and sustain outrigger
+                  paddling on Lake Coeur d'Alene. All donations are 501(c)(3) tax-deductible.
+                </p>
+                <div className="pt-2">
+                  <a
+                    href="https://www.zeffy.com/en-US/donation-form/sponsorship-for-cda-outrigger-canoe-club"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center font-heading font-bold text-base px-8 py-3.5 rounded-xl bg-accent text-accent-foreground hover:bg-accent/90 transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5"
+                  >
+                    Donate / Become a Sponsor
+                  </a>
+                </div>
+                <p className="text-xs text-muted-foreground pt-1">
+                  100% of your donation goes directly to CDA Outrigger Canoe Club via secure checkout.
+                </p>
               </div>
             </div>
           </div>
