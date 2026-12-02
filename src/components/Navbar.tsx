@@ -41,13 +41,12 @@ const Navbar = () => {
         <div className="hidden md:flex items-center gap-6 lg:gap-8">
           {navLinks.map((link) => (
             <a
-              key={link.href}
-              href={link.href}
-              className={`font-body font-medium text-sm tracking-wide transition-colors duration-300 hover:text-accent ${
-                scrolled ? "text-foreground" : "text-primary-foreground/90"
-              }`}
+              href="https://www.zeffy.com/en-US/donation-form/sponsorship-for-cda-outrigger-canoe-club"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-body text-sm text-primary-foreground/60 hover:text-accent transition-colors"
             >
-              {link.label}
+              Sponsorship
             </a>
           ))}
           <Button variant="accent" size="sm" asChild>
