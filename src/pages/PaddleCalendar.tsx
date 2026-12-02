@@ -13,55 +13,267 @@ interface PaddleSession {
 }
 
 const paddleSessions: PaddleSession[] = [
-  // May 2026
-  { date: new Date(2026, 4, 1), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 4, 3), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 4, 8), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 4, 10), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 4, 15), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 4, 17), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 4, 22), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 4, 24), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 4, 29), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 4, 31), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  // June 2026
-  { date: new Date(2026, 5, 5), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 5, 7), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 5, 12), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 5, 14), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 5, 19), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 5, 21), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 5, 26), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 5, 28), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  // July 2026
-  { date: new Date(2026, 6, 3), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 6, 5), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 6, 10), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 6, 12), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 6, 17), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 6, 19), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 6, 24), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 6, 26), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 6, 31), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  // August 2026
-  { date: new Date(2026, 7, 2), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 7, 7), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 7, 9), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 7, 14), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 7, 16), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 7, 21), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 7, 23), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 7, 28), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 7, 30), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  // September 2026
-  { date: new Date(2026, 8, 4), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 8, 6), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 8, 11), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 8, 13), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 8, 18), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 8, 20), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 8, 25), label: "Friday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
-  { date: new Date(2026, 8, 27), label: "Sunday Paddle", time: "5:00 PM", location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts" },
+  // May 2027
+  {
+    date: new Date(2027, 4, 7),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 4, 9),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 4, 14),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 4, 16),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 4, 21),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 4, 23),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 4, 28),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 4, 30),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+
+  // June 2027
+  {
+    date: new Date(2027, 5, 4),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 5, 6),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 5, 11),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 5, 13),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 5, 18),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 5, 20),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 5, 25),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 5, 27),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+
+  // July 2027
+  {
+    date: new Date(2027, 6, 2),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 6, 4),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 6, 9),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 6, 11),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 6, 16),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 6, 18),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 6, 23),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 6, 25),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 6, 30),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+
+  // August 2027
+  {
+    date: new Date(2027, 7, 1),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 7, 6),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 7, 8),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 7, 13),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 7, 15),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 7, 20),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 7, 22),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 7, 27),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 7, 29),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+
+  // September 2027
+  {
+    date: new Date(2027, 8, 3),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 8, 5),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 8, 10),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 8, 12),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 8, 17),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 8, 19),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 8, 24),
+    label: "Friday Paddle",
+    time: "5:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
+  {
+    date: new Date(2027, 8, 26),
+    label: "Sunday Paddle",
+    time: "3:00 PM",
+    location: "NIC Beach — Just South of Yap-Keehn-Um Beach Volleyball Courts",
+  },
 ];
 
 const paddleDates = paddleSessions.map((s) => s.date);
@@ -73,7 +285,7 @@ function isSameDay(a: Date, b: Date) {
 const PaddleCalendar = () => {
   const navigate = useNavigate();
   const [selectedDate, setSelectedDate] = useState<Date | undefined>();
-  const [month, setMonth] = useState<Date>(new Date(2026, 4, 1));
+  const [month, setMonth] = useState<Date>(new Date(2027, 4, 1));
 
   const selectedSession = selectedDate ? paddleSessions.find((s) => isSameDay(s.date, selectedDate)) : null;
 
@@ -107,7 +319,8 @@ const PaddleCalendar = () => {
             Summer Paddle <span className="text-accent">Calendar</span>
           </h1>
           <p className="font-body text-primary-foreground/80 text-lg max-w-2xl">
-            Browse our 2026 paddle schedule and RSVP for sessions. Click any highlighted date to see details and sign up.
+            Browse our 2027 paddle schedule and RSVP for sessions. Click any highlighted date to see details and sign
+            up.
           </p>
           <div className="mt-5 inline-flex items-center gap-2 rounded-full bg-accent text-accent-foreground font-body font-semibold text-sm px-4 py-2 shadow-elevated">
             Summer paddles are free and open to all.
@@ -137,7 +350,8 @@ const PaddleCalendar = () => {
                 caption: "flex justify-center pt-1 relative items-center",
                 caption_label: "font-heading font-bold text-xl text-foreground",
                 nav: "space-x-2 flex items-center",
-                nav_button: "h-9 w-9 bg-muted hover:bg-accent/20 text-foreground rounded-lg p-0 flex items-center justify-center transition-colors",
+                nav_button:
+                  "h-9 w-9 bg-muted hover:bg-accent/20 text-foreground rounded-lg p-0 flex items-center justify-center transition-colors",
                 nav_button_previous: "absolute left-1",
                 nav_button_next: "absolute right-1",
                 table: "w-full border-collapse",
@@ -146,14 +360,15 @@ const PaddleCalendar = () => {
                 row: "flex w-full mt-1",
                 cell: "w-full text-center text-sm p-0.5 relative",
                 day: "h-10 w-full rounded-lg font-body text-sm transition-all hover:bg-muted aria-selected:bg-primary aria-selected:text-primary-foreground",
-                day_selected: "bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground focus:bg-primary focus:text-primary-foreground font-bold",
+                day_selected:
+                  "bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground focus:bg-primary focus:text-primary-foreground font-bold",
                 day_today: "border-2 border-accent",
                 day_outside: "text-muted-foreground/40 opacity-50",
                 day_disabled: "text-muted-foreground opacity-30",
                 day_hidden: "invisible",
               }}
-              fromMonth={new Date(2026, 4, 1)}
-              toMonth={new Date(2026, 8, 30)}
+              fromMonth={new Date(2027, 4, 1)}
+              toMonth={new Date(2027, 8, 30)}
             />
           </div>
 
@@ -162,11 +377,14 @@ const PaddleCalendar = () => {
             {/* Selected session detail */}
             {selectedSession ? (
               <div className="bg-card rounded-xl shadow-elevated p-6 border-l-4 border-accent animate-fade-slide-up">
-                <h3 className="font-heading font-bold text-lg text-foreground mb-1">
-                  {selectedSession.label}
-                </h3>
+                <h3 className="font-heading font-bold text-lg text-foreground mb-1">{selectedSession.label}</h3>
                 <p className="font-body text-sm text-accent font-semibold mb-4">
-                  {selectedSession.date.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })}
+                  {selectedSession.date.toLocaleDateString("en-US", {
+                    weekday: "long",
+                    month: "long",
+                    day: "numeric",
+                    year: "numeric",
+                  })}
                 </p>
                 <div className="space-y-3 mb-5">
                   <div className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -231,7 +449,6 @@ const PaddleCalendar = () => {
           </div>
         </div>
       </div>
-
     </div>
   );
 };
