@@ -22,19 +22,19 @@ const Footer = () => {
           <div className="flex flex-col gap-2">
             <p className="font-heading font-semibold text-sm text-primary-foreground/80 mb-1">Quick Links</p>
             <a
-              href="#about"
+              href="/#about"
               className="font-body text-sm text-primary-foreground/60 hover:text-accent transition-colors"
             >
               About
             </a>
             <a
-              href="#schedule"
+              href="/#schedule"
               className="font-body text-sm text-primary-foreground/60 hover:text-accent transition-colors"
             >
               Schedule
             </a>
             <a
-              href="#events"
+              href="/#events"
               className="font-body text-sm text-primary-foreground/60 hover:text-accent transition-colors"
             >
               Events
@@ -46,7 +46,7 @@ const Footer = () => {
               Sponsorship
             </a>
             <a
-              href="#contact"
+              href="/#contact"
               className="font-body text-sm text-primary-foreground/60 hover:text-accent transition-colors"
             >
               Contact

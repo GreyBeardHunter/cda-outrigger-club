@@ -3,12 +3,12 @@ import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Schedule", href: "#schedule" },
+  { label: "About", href: "/#about" },
+  { label: "Schedule", href: "/#schedule" },
   { label: "Calendar", href: "/calendar" },
-  { label: "Events", href: "#events" },
+  { label: "Events", href: "/#events" },
   { label: "Sponsorship", href: "/sponsorship" },
-  { label: "Contact", href: "#contact" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 const Navbar = () => {
@@ -28,7 +28,7 @@ const Navbar = () => {
       }`}
     >
       <div className="container flex items-center justify-between h-16 md:h-20">
-        <a href="#" className="flex items-center">
+        <a href="/" className="flex items-center">
           <img
             src="https://i.postimg.cc/tJNy0KC5/CDA-Outrigger-Canoe-Club-transparent-(1).png"
             alt="CDA Outrigger"
@@ -54,7 +54,7 @@ const Navbar = () => {
           ))}
 
           <Button variant="accent" size="sm" asChild>
-            <a href="#schedule">Paddle With Us</a>
+            <a href="/#schedule">Paddle With Us</a>
           </Button>
         </div>
 
@@ -81,7 +81,7 @@ const Navbar = () => {
               </a>
             ))}
             <Button variant="accent" asChild className="mt-2">
-              <a href="#schedule" onClick={() => setMobileOpen(false)}>
+              <a href="/#schedule" onClick={() => setMobileOpen(false)}>
                 Paddle With Us
               </a>
             </Button>
